@@ -52,7 +52,7 @@ class EfficiencyTests(unittest.TestCase):
 
     def test_oversized_pack_does_not_block_smaller_pack(self):
         with tempfile.TemporaryDirectory() as folder:
-            root = Path(folder)
+            root = Path(folder).resolve()  # Windows temp paths may use 8.3 short names
             (root / "large.md").write_text("x" * 500)
             (root / "small.md").write_text("MANDATORY CHECK")
             selected = [{"id": "frontend", "reference": "large.md"},
