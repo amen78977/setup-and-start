@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.3.0 — lean guidance (2026-12-15)
+
+- Cut `SKILL.md` by more than half. Everything except the boundaries is now a default the agent may skip; small tasks load no reference.
+- Add on-demand `handoff` and `project-memory` packs, merged from `smart-build-workflow`. Both load only when asked for.
+- Support findings-first diagnosis and multi-input checks for prompts and skills.
+- Send the runner's UI evidence instructions only for UI tasks. Acceptance gates are unchanged.
+- Add a size-budget test so the always-loaded text cannot quietly grow back.
+- Document the research behind this in `docs/GUIDANCE_SIZE.md`.
+
 ## v1.2.0 — scoped delegation contracts (2026-10-14)
 
 - Generate self-contained builder briefs with actual checks, ownership and a result contract.

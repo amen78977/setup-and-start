@@ -29,6 +29,8 @@ CASES = [
     ("Fix visual CSS spacing in React", "build", "frontend", "backend"),
     ("Plan privacy and security threat model", "plan", "security", "frontend"),
     ("Automate MCP agent workflow", "build", "automation", "frontend"),
+    ("اكتب ورقة تسليم", "build", "handoff", "coding"),
+    ("نظف ملف CLAUDE.md", "build", "project-memory", "coding"),
 ]
 
 

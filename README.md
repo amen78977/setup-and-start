@@ -4,7 +4,9 @@
 
 Portable, small-context orchestration skill for **Claude Code, Codex, OpenCode** and other Agent Skills-compatible assistants. It routes software tasks to a maximum of three relevant guidance packs at a time, uses Caveman-style token discipline, and specifies an implementation → tests → independent review → repair workflow.
 
-> **Status: v1.2.0 — scoped delegation contracts release.** The one-entry skill, bounded phase router and opt-in local runner have automated regression, subprocess integration and real-browser coverage. Optional model routing and autonomous CLI workflows remain environment-dependent: this project does **not** raise the model's intrinsic intelligence, guarantee zero bugs, or promise lower cost on every task. Its purpose is to improve coding-agent workflows, **not** compete directly with any app builder.
+> **Status: v1.3.0 — lean guidance release.** The one-entry skill, bounded phase router and opt-in local runner have automated regression, subprocess integration and real-browser coverage. Optional model routing and autonomous CLI workflows remain environment-dependent: this project does **not** raise the model's intrinsic intelligence, guarantee zero bugs, or promise lower cost on every task. Its purpose is to improve coding-agent workflows, **not** compete directly with any app builder.
+
+Guidance is kept small on purpose: see [why](docs/GUIDANCE_SIZE.md).
 
 ## Quick start — no Python needed for the skill itself
 
@@ -62,8 +64,8 @@ use only Python's standard library.
 
 ### Autonomous workflow improvements
 
-The entry skill now includes a decision protocol for working inline, delegating
-bounded work, reviewing high-impact changes and verifying UI journeys. The phase
+The entry skill scales effort to the task: small changes load no reference, and
+everything except its boundaries is a default the agent may skip. The phase
 plan exposes acceptance gates and file ownership rules. The local runner prefers
 a separate reviewer provider, but can use a distinct configured reviewer model
 on the same CLI when a model inventory is supplied. Review refuses oversized new
